@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Feedback Form - Smart City Transport</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">
+<img src="bus.png" alt="Logo">
+<span class="portal-name">Smart City Transport Portal</span>
+</div>
+
+<ul class="menu">
+<li><a href="index.html">Home</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="service-category.html">Services</a></li>
+<li><a href="feedback-form.html">Feedback</a></li>
+<li><a href="transport-links.html">Links</a></li>
+</ul>
+</nav>
+
+<div class="welcome-box">
+Feedback Form
+</div>
+
+<div class="form-container">
+
+<form>
+
+<h2>Submit Your Feedback</h2>
+
+<input type="text" name="name" placeholder="Enter Name" required>
+
+<input type="email" name="email" placeholder="Enter Email" required>
+
+<input type="text" name="phone" placeholder="Enter Phone Number" required>
+
+<select name="service" required>
+<option value="">Select Service</option>
+<option value="Bus Service">Bus Service</option>
+<option value="Timing">Timing</option>
+<option value="Cleanliness">Cleanliness</option>
+</select>
+
+<textarea name="message" placeholder="Enter Feedback" rows="5" required></textarea>
+
+<div class="btn-group">
+
+<button type="submit"
+formaction="post_registration.php"
+formmethod="POST" class="fare-btn">
+Submit via POST
+</button>
+
+<button type="submit"
+formaction="get_registration.php"
+formmethod="GET" class="fare-btn">
+Submit via GET
+</button>
+
+<button type="submit"
+formaction="request_registration.php"
+formmethod="POST" class="fare-btn">
+Submit via REQUEST
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
